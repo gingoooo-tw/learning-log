@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# 私人筆記（如果有想寫但不想公開的）
+private/
+*.private.md
+
+# 環境變數
+.env
+.env.local
